@@ -1,4 +1,4 @@
-## Getting xfile
+# Getting xfile
 
 **xfile.dat** is a file from **RE4 (2007/Sourcenext)** version that contains essential 3D model assets (items, enemies, interactable objects, etc). This data serves as the **default** source for model display in Re4QuadX because it is convenient and lightweight. 
 
@@ -28,7 +28,7 @@ For the 3D models to work, you must either **restart the program** or **check th
 
 ***
 
-## Getting game paths
+# Getting game paths
 
 **Game paths** are the link between Re4QuadX and your specific game installation. This is essential for locating necessary room data.
 
@@ -36,6 +36,6 @@ In the **Settings** menu, assign the **root folder** of your target *Resident Ev
 
 ***
 
-## Tools
+# Tools
 
 Check the **[Automation and Tools](https://github.com/r3nzk/Re4QuadX/wiki/Automation-and-Tools)** page for an in-depth guide on utilizing advanced features and batch utilities.
