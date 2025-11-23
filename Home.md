@@ -8,7 +8,7 @@ Use the navigation sidebar to quickly jump to key documentation sections:
 
 ## Quick Start
 
-* **[xFile Setup Guide](https://github.com/r3nzk/Re4QuadX/wiki/Initial-Setup-Guide)**: Essential steps for configuring game paths and necessary asset files (`xFile.dat`).
+* **[xFile Setup Guide](https://github.com/r3nzk/Re4QuadX/wiki/Setup)**: Essential steps for configuring game paths and necessary asset files (`xFile.dat`).
 * **[Automation and Tools](https://github.com/r3nzk/Re4QuadX/wiki/Automation-and-Tools)**: Documentation on setting up and using integrated external tool automation.
 
 ## Support
